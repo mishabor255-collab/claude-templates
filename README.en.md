@@ -35,6 +35,14 @@ Materials for our short videos about Claude, Claude Code and Codex. Download the
 | [memory_update_guide.md](memory_update_guide.md) | Claude's memory: fix outdated information | MEMORY |
 | [brief_answers_guide.md](brief_answers_guide.md) | Instructions for Claude: short answers, no fluff | BRIEF |
 | [calendar_slot_guide.md](calendar_slot_guide.md) | Google Calendar in Claude: find a free hour | SLOT |
+| [research_review_guide.md](research_review_guide.md) | Research in Claude: compare products with linked sources | REVIEW |
+| [edit_branch_guide.md](edit_branch_guide.md) | The pencil: edit your message instead of starting a new chat | BRANCH |
+| [gmail_ticket_guide.md](gmail_ticket_guide.md) | Gmail in Claude: find the email you need (ticket, booking) | TICKET |
+| [lecture_quiz_guide.md](lecture_quiz_guide.md) | Lecture quiz: an interactive artifact to prep for an exam | QUIZ |
+| [harsh_critic_guide.md](harsh_critic_guide.md) | Harsh critic: Claude finds the weak spots in your idea | CRITIC |
+| [rewind_undo_guide.md](rewind_undo_guide.md) | /rewind in Claude Code: roll code back to a working version | UNDO |
+| [my_style_guide.md](my_style_guide.md) | Claude writes in your style: a style profile from your texts | STYLE |
+| [questions_first_guide.md](questions_first_guide.md) | "Ask me questions first": real text instead of a template | ASK |
 
 ## How to use the CLAUDE.md template
 1. Download `CLAUDE_template.en.md` and put it in the root of your project.

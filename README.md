@@ -35,6 +35,14 @@
 | [memory_update_гайд.md](memory_update_гайд.md) | Память Claude: как исправить устаревшие сведения | ПАМЯТЬ |
 | [brief_answers_гайд.md](brief_answers_гайд.md) | Инструкции для Claude: короткие ответы без воды | КОРОЧЕ |
 | [calendar_slot_гайд.md](calendar_slot_гайд.md) | Google Calendar в Claude: найти свободный час | ОКНО |
+| [research_review_гайд.md](research_review_гайд.md) | Research в Claude: сравнение товаров со ссылками на источники | ОБЗОР |
+| [edit_branch_гайд.md](edit_branch_гайд.md) | Карандаш: исправить своё сообщение, не начиная новый чат | ВЕТКА |
+| [gmail_ticket_гайд.md](gmail_ticket_гайд.md) | Gmail в Claude: найти нужное письмо (билет, бронь) | БИЛЕТ |
+| [lecture_quiz_гайд.md](lecture_quiz_гайд.md) | Тест по лекции: интерактивный артефакт для подготовки к экзамену | ТЕСТ |
+| [harsh_critic_гайд.md](harsh_critic_гайд.md) | Строгий критик: Claude ищет слабые места в твоей идее | КРИТИК |
+| [rewind_undo_гайд.md](rewind_undo_гайд.md) | /rewind в Claude Code: откатить код к рабочей версии | ОТКАТ |
+| [my_style_гайд.md](my_style_гайд.md) | Claude пишет в твоём стиле: описание стиля по твоим текстам | СТИЛЬ |
+| [questions_first_гайд.md](questions_first_гайд.md) | «Сначала задай вопросы»: живой текст вместо шаблона | ВОПРОСЫ |
 
 ## Как пользоваться шаблоном CLAUDE.md
 1. Скачай `CLAUDE_шаблон.md` и положи в корень своего проекта.
